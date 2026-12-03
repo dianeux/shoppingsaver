@@ -143,6 +143,7 @@ const LEXICON: [string[], Entry][] = [
   [["quince"], brand("Quince", "quince")],
   [["everlane"], brand("Everlane", "everlane")],
   [["old navy", "oldnavy", "老海軍"], brand("Old Navy", "oldnavy")],
+  [["banana republic factory", "banana republic", "br factory", "香蕉共和國"], brand("Banana Republic Factory", "brfactory")],
 ];
 
 /** Every label the lexicon can show (for checking translations). */

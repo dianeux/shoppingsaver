@@ -1,4 +1,4 @@
-export const BRAND_IDS = ["hm", "zara", "uniqlo", "gu", "oldnavy", "muji", "pact", "everlane", "quince"] as const;
+export const BRAND_IDS = ["hm", "zara", "uniqlo", "gu", "oldnavy", "brfactory", "muji", "pact", "everlane", "quince"] as const;
 export type BrandId = (typeof BRAND_IDS)[number];
 
 export interface BrandInfo {
@@ -23,6 +23,8 @@ export const BRANDS: Record<BrandId, BrandInfo> = {
   uniqlo: { id: "uniqlo", name: "Uniqlo", positioning: "機能基本款", officialHosts: ["www.uniqlo.com"], blocked: "no response to non-browser clients" },
   gu: { id: "gu", name: "GU", positioning: "快時尚", officialHosts: ["www.gu-global.com"], blocked: "no response to non-browser clients" },
   oldnavy: { id: "oldnavy", name: "Old Navy", positioning: "平價基本款", officialHosts: ["oldnavy.gap.com", "api.gap.com"] }, // search API host
+  // Gap Inc.'s outlet line; same search API and product pages as Old Navy.
+  brfactory: { id: "brfactory", name: "Banana Republic Factory", positioning: "質感通勤款", officialHosts: ["bananarepublicfactory.gapfactory.com", "api.gap.com"] },
   everlane: { id: "everlane", name: "Everlane", positioning: "透明定價基本款", officialHosts: ["www.everlane.com"] },
   muji: { id: "muji", name: "Muji", positioning: "無印基本款", officialHosts: ["www.muji.us"] },
   pact: { id: "pact", name: "Pact", positioning: "有機棉基本款", officialHosts: ["wearpact.com"] },

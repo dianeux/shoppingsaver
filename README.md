@@ -31,6 +31,7 @@ GitHub Actions (nightly)            Vercel (Next.js 16)
 |---|---|---|---|
 | Muji | ✓ | Shopify `collections/<handle>/products.json` + 商品頁「Material & Care」（只抓新增或變動的商品） | ~10（清單）+ 變動商品數 |
 | Pact | ✓ | 自建平台（非 Shopify）。商品頁用的 `POST /controller/product`，不帶分類時一次回傳整個 apparel / underwear / clearance，含成分、各尺寸庫存與價格 | 3 |
+| Banana Republic Factory | ✓ | 與 Old Navy 同一套 Gap 平台：`api.gap.com` 商品 API（brand `brfs`，女裝／男裝各兩個總表＋配件）＋商品頁「Fabric & care」。商品類型很粗，品類以品名判斷 | ~20（清單）+ 變動商品數 |
 | Quince | ✓ | Next.js 網站。女裝服飾列表頁前 30 件在伺服器端渲染，其餘由網站自己的 presentation-layer API 分頁（與頁面捲動時的呼叫相同）；成分只在商品頁，新品或變動時才抓 | ~43（列表）+ 變動商品數 |
 | Uniqlo、GU | ✗ 暫無法接入 | 兩站對所有非瀏覽器程式都不回應（連 robots.txt 都逾時），要取得資料只能偽裝成瀏覽器，違反本專案「標明 User-Agent、不偽裝」原則 | — |
 | H&M、Zara | 未接 | — | — |

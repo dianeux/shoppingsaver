@@ -11,6 +11,7 @@ import { L2_INDEX } from "@/domain/taxonomy";
 import { normalizeSize, sortSizes } from "@/domain/sizes";
 import { everlaneAdapter } from "./adapters/everlane";
 import { mujiAdapter } from "./adapters/muji";
+import { brFactoryAdapter } from "./adapters/brfactory";
 import { oldNavyAdapter } from "./adapters/oldnavy";
 import { pactAdapter } from "./adapters/pact";
 import { quinceAdapter } from "./adapters/quince";
@@ -31,6 +32,7 @@ const ADAPTERS: Partial<Record<BrandId, BrandAdapter>> = {
   quince: quinceAdapter,
   everlane: everlaneAdapter,
   oldnavy: oldNavyAdapter,
+  brfactory: brFactoryAdapter,
 };
 
 /** Price history retention (PRD F13: ≥ 90 days). */

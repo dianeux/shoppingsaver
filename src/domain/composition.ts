@@ -129,7 +129,8 @@ export function normalizeLabels(text: string): string {
  * caller can fall back to the LLM extractor rather than guess.
  */
 export function parseComposition(input: string): ParseResult {
-  const text = normalizeLabels(input);
+  // Stored label text can still carry numeric HTML entities ("LENZING&#153 ECOVERO").
+  const text = normalizeLabels(input.replace(/&#(\d{2,5});?/g, " "));
   if (!text) return { ok: false, reason: "empty" };
 
   // Split on "Label:" boundaries. Labels are short words before a colon.
