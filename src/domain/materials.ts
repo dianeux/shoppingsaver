@@ -54,7 +54,7 @@ export const FIBERS: Record<Fiber, { class: FiberClass; label: string; synonyms:
   lyocell: { class: "regenerated", label: "天絲", synonyms: ["lyocell", "tencel", "tencel lyocell", "tencel™ lyocell"] },
   modal: { class: "regenerated", label: "莫代爾", synonyms: ["modal", "tencel modal", "micro modal", "micromodal"] },
   cupro: { class: "regenerated", label: "銅氨", synonyms: ["cupro", "cupra", "bemberg"] },
-  viscose: { class: "regenerated", label: "嫘縈", synonyms: ["viscose", "rayon", "ecovero", "ecovero viscose", "lenzing ecovero viscose"] },
+  viscose: { class: "regenerated", label: "嫘縈", synonyms: ["viscose", "rayon", "ecovero", "ecovero viscose", "lenzing ecovero viscose", "livaeco", "birla livaeco", "birla livaeco rayon", "livaeco rayon"] },
   acetate: { class: "regenerated", label: "醋酸纖維", synonyms: ["acetate"] },
   triacetate: { class: "regenerated", label: "三醋酸纖維", synonyms: ["triacetate"] },
   // FTC generic name for regenerated protein fiber (e.g. soy); natural feedstock, chemical process — same tier as rayon.

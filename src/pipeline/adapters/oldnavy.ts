@@ -23,7 +23,7 @@ const PAGE_SIZE = 300;
 /** Bump when extraction logic changes so stored results are re-extracted. */
 const EXTRACTOR_VERSION = "oldnavy-extract-1";
 
-interface OldNavyColor {
+export interface OldNavyColor {
   ccId: string;
   ccName: string;
   effectivePrice: string;
@@ -82,7 +82,7 @@ export function groupStyles(pages: OldNavyPage[]): OldNavyGroup[] {
 }
 
 /** Style names sometimes carry a trailing fit/size note ("-- 6-inch inseam - No"); keep the name itself. */
-function cleanName(name: string): string {
+export function cleanName(name: string): string {
   return name.split(/\s+--\s+/)[0].trim();
 }
 
@@ -135,7 +135,11 @@ export function extractOldNavyComposition(html: string): string | null {
   const m = html.match(/\\"id\\":\\"fabric\\"[\s\S]{0,400}?\\"bullets\\":\[([\s\S]*?)\]/);
   if (!m) return null;
   const bullets = [...m[1].matchAll(/\\"((?:[^"\\]|\\\\.|\\u[0-9a-fA-F]{4})*?)\\"/g)].map((b) =>
-    b[1].replace(/\\u([0-9a-fA-F]{4})/g, (_, h: string) => String.fromCharCode(parseInt(h, 16))).trim(),
+    b[1]
+      .replace(/\\u([0-9a-fA-F]{4})/g, (_, h: string) => String.fromCharCode(parseInt(h, 16)))
+      // Numeric HTML entities, sometimes without the ";" ("LENZING&#153 ECOVERO&#153 viscose").
+      .replace(/&#(\d{2,5});?/g, (_, d: string) => String.fromCharCode(Number(d) === 153 ? 0x2122 : Number(d)))
+      .trim(),
   );
   const fiber = bullets.filter((b) => FIBER_SHARE.test(b));
   return fiber.length ? fiber.join(" / ") : null;

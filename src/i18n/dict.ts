@@ -234,7 +234,7 @@ const zh = {
     red: "紅", pink: "粉", purple: "紫", yellow: "黃", orange: "橘", pattern: "花紋",
   } satisfies Record<ColorFamily, string>,
   positioning: {
-    hm: "快時尚", zara: "快時尚", uniqlo: "機能基本款", gu: "快時尚", oldnavy: "平價基本款",
+    hm: "快時尚", zara: "快時尚", uniqlo: "機能基本款", gu: "快時尚", oldnavy: "平價基本款", brfactory: "質感通勤款",
     everlane: "透明定價基本款", muji: "無印基本款", pact: "有機棉基本款", quince: "工廠直營精品基本款",
   } satisfies Record<BrandId, string>,
 };
@@ -477,7 +477,7 @@ const en: Dict = {
     red: "Red", pink: "Pink", purple: "Purple", yellow: "Yellow", orange: "Orange", pattern: "Pattern",
   },
   positioning: {
-    hm: "fast fashion", zara: "fast fashion", uniqlo: "technical basics", gu: "fast fashion", oldnavy: "budget basics",
+    hm: "fast fashion", zara: "fast fashion", uniqlo: "technical basics", gu: "fast fashion", oldnavy: "budget basics", brfactory: "polished workwear",
     everlane: "transparent-pricing basics", muji: "no-brand basics", pact: "organic-cotton basics", quince: "direct-from-factory basics",
   },
 };
